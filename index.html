@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Smart Campus Event Management System for students"
+    />
+    <title>Smart Campus Events</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <div class="header-image">
+          <a href="#"
+            ><img
+              src="public/uop_crest.png"
+              alt="university crest"
+              id="university-crest"
+          /></a>
+        </div>
+
+        <div class="header-text">
+          <h1>University of Peradeniya</h1>
+          <h2>Smart Campus Event Management</h2>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#events">Upcoming Events</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#summary">My Registrations</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><button id="theme-toggle">☾ Dark Mode</button></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About Smart Campus Events</h2>
+        <p>
+          The Smart Campus Events system is designed to help students stay
+          informed about upcoming events on University of Peradeniya. It
+          provides an easy-to-use platform for registering and managing event
+          attendance.
+        </p>
+      </section>
+
+      <section id="events">
+        <h2>Upcoming Events</h2>
+        <div id="event-container" class="grid-container"></div>
+      </section>
+
+      <section id="register">
+        <h2>Event Registration</h2>
+        <form id="registration-form">
+          <fieldset>
+            <legend>Student Information</legend>
+
+            <label for="student-name">Full Name:</label>
+            <input
+              type="text"
+              id="student-name"
+              required
+              minlength="3"
+              placeholder="John Doe"
+            />
+            <label for="student-email">Email Address:</label>
+            <input
+              type="email"
+              id="student-email"
+              required
+              placeholder="registration-number@sci.ac.lk"
+            />
+            <label for="event-select">Select Event:</label>
+            <select id="event-select" required>
+              <option value="">-- Choose an Event --</option>
+            </select>
+
+            <button type="submit">Register Now</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <aside aria-live="polite">
+        <h2 style="margin-left: 3rem">My Registrations</h2>
+        <div id="summary">
+          <p>Total Registered: <span id="total-count">0</span></p>
+          <ul id="registration-list"></ul>
+        </div>
+      </aside>
+
+      <section>
+        <h2>Contact Us</h2>
+        <div id="contact">
+          <h2>Contact Us</h2>
+          <div class="contact-info">
+            <p>
+              If you have any questions or need assistance, please reach out to
+              us:
+            </p>
+            <ul>
+              <li>Email: itcenter@uop.edu.lk</li>
+              <li>Phone: +94 81 234 5678</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Smart Campus Management System</p>
+      <p>Made by ThishanJay</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
